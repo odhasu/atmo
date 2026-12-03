@@ -1,0 +1,35 @@
+<svg width="1952.65" height="1175.765" viewBox="-256 604.965 1952.65 1175.765" fill="none" xmlns="http://www.w3.org/2000/svg">
+<ellipse id="Ellipse 21856" cx="721.614" cy="1185.105" rx="940.215" ry="545.235" fill="url(#glow)"/>
+<g id="Ellipse 21858" filter="url(#rim-blur)" style="mix-blend-mode:plus-lighter">
+<ellipse cx="721.614" cy="1177.233" rx="940.214" ry="545.233" fill="url(#rim)"/>
+</g>
+<g id="Ellipse 21857" filter="url(#body-shadow)">
+<ellipse cx="720.325" cy="1215.365" rx="976.325" ry="565.365" fill="#020202"/>
+</g>
+<defs>
+<filter id="rim-blur" x="-245.635" y="604.965" width="1934.5" height="1144.54" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="13.5175"/>
+</filter>
+<filter id="body-shadow" x="-256" y="650" width="1952.65" height="1130.73" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="9.46225" operator="erode" in="SourceAlpha" result="erodedAlpha"/>
+<feOffset dy="12.1658"/>
+<feGaussianBlur stdDeviation="13.5175"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.2 0"/>
+<feBlend mode="normal" in2="shape"/>
+</filter>
+<radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(721.614 639.87) rotate(90) scale(1090.47 476.766)">
+<stop stop-color="#FDFDFD"/>
+<stop offset="1" stop-color="#262626"/>
+</radialGradient>
+<radialGradient id="rim" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(721.614 632) rotate(90) scale(1090.47 476.766)">
+<stop stop-color="#FDFDFD"/>
+<stop offset="1" stop-color="#979797"/>
+</radialGradient>
+</defs>
+</svg>

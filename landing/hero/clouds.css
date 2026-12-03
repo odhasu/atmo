@@ -1,0 +1,103 @@
+.hero-scene {
+  --hero-white: #fff;
+  --hero-soft-white: #f5f6fb;
+  --hero-indigo: #5457f5;
+  --hero-sky-top: #2e30af;
+  --hero-lavender: #c7d0ff;
+  --hero-navy: #101638;
+}
+
+.hero-clouds,
+.hero-clouds picture,
+.hero-clouds::before,
+.hero-clouds::after {
+  position: absolute;
+  inset: 0;
+}
+
+.hero-clouds {
+  isolation: isolate;
+  pointer-events: none;
+  background: var(--hero-sky-top);
+}
+
+.hero-clouds img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 24%;
+}
+
+.hero-clouds::before,
+.hero-clouds::after {
+  content: "";
+  z-index: 1;
+}
+
+.hero-clouds::before {
+  background: var(--hero-indigo);
+  mix-blend-mode: hue;
+}
+
+.hero-clouds::after {
+  background: linear-gradient(
+    180deg,
+    var(--hero-sky-top) 0% 26%,
+    rgb(53 55 180 / 78%) 32%,
+    transparent 41%
+  );
+}
+
+.hero-scene .hero-copy h1 {
+  background: none;
+  color: var(--hero-white);
+  font-size: clamp(42px, min(6.6vw, 9.5svh), 96px);
+  letter-spacing: -.055em;
+  line-height: 1.04;
+  text-transform: none;
+  text-wrap: balance;
+}
+
+.hero-scene .hero-copy p {
+  color: var(--hero-soft-white);
+}
+
+.hero-scene .download-button {
+  background: var(--hero-white);
+  color: var(--hero-navy);
+}
+
+.hero-scene .download-button:hover {
+  background: #e8ecff;
+}
+
+.hero-scene .deck-trigger {
+  background: rgb(16 22 56 / 42%);
+  border-color: rgb(235 239 255 / 54%);
+  color: var(--hero-white);
+  transition-property: background-color, border-color, translate;
+}
+
+.hero-scene .deck-trigger:hover {
+  background: rgb(23 35 89 / 72%);
+  border-color: var(--hero-white);
+}
+
+.hero-scene :is(a, button):focus-visible {
+  outline-color: var(--hero-lavender);
+}
+
+@media (max-width: 760px) {
+  .hero-clouds img {
+    object-position: 51% center;
+  }
+
+  .hero-clouds::after {
+    background: linear-gradient(180deg, var(--hero-sky-top) 0% 26%, transparent 36%);
+  }
+
+  .hero-scene .hero-copy h1 {
+    font-size: clamp(34px, 10.5vw, 58px);
+  }
+}
