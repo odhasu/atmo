@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "outputDirectory": ".",
+  "rewrites": [
+    { "source": "/atmo/:asset+", "destination": "/:asset+" }
+  ]
+}
